@@ -1,4 +1,3 @@
- #StarBase-Comm
 StarBase-Comm 定位：
 - 面向可发射 SDR（PlutoSDR/LDSDR 等）的基带/传输实验软件
 - 第一业务：高清视频传输；音频可选
